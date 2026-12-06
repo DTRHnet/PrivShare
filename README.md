@@ -1,3 +1,5 @@
+> **Archived — superseded.** PrivShare v1 is frozen as of 2026-12-06. The current version is PrivShare 2.0: https://github.com/DTRHnet/service.privshare
+
  ``` 
       ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::       
       ::                                                                                  ::       
